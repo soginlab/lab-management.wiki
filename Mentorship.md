@@ -1,0 +1,1 @@
+Welcome to the Sogin Lab! We are very excited to get to know you and support you both personally and professionally as an undergraduate researcher. This document outlines what I expect from undergraduates in my research group and what undergraduates can expect from me. 
