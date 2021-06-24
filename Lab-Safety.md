@@ -17,7 +17,7 @@ In addition to these safety courses, you also must take a PPE quiz after underst
 
 ## Long Term Members
 Graduate and other long term members (>1 year) must take the following: 
-* Field Safety (ME-EHS-IL-FIELDSA-01-00-0810) - https://ehs.ucmerced.edu/researchers-labs/field-safety
+* Field Safety (ME-EHS-IL-FIELDSA-01-00-0810) - more info [here](https://ehs.ucmerced.edu/researchers-labs/field-safety)
 * Compressed Gases (ME-EHS-UCSKSS0019-ECO)
 * IATA Biological Dangerous Good Shipping (ME-EHS-IL-BIOSHIP-01)
 * Injury & Illness Prevention Program (IIPP)
