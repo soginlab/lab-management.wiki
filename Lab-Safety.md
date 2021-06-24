@@ -12,7 +12,7 @@ All lab members must take the following courses prior to starting in the lab and
 * Biosafety (ME-EHS-BIOSAF-COMPLIANCE)
 
 **PPE**
-In addition to these safety courses, you also must take a PPE quiz after understanding the Lab Hazard Assessment in the Health and Safety Module. See [here](https://ehs.ucmerced.edu/researchers-labs/ppe/obtaining-ppe) for more details. After following these instructions and completing the PPE safety training, you will need to obtain PPE through the campus EH&S department 
+In addition to these safety courses, you also must take a PPE quiz after understanding the Lab Hazard Assessment in the Risk and Safety Solutions. See [here](https://ehs.ucmerced.edu/researchers-labs/ppe/obtaining-ppe) for more details. After following these instructions and completing the PPE safety training, you will need to obtain PPE through the campus EH&S department 
 
 
 ## Long Term Members
