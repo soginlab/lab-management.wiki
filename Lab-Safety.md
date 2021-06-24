@@ -23,5 +23,7 @@ Graduate and other long term members (>1 year) must take the following:
 * Injury & Illness Prevention Program (IIPP)
 * Waste Management (ME-EHS-WASTEM-UCLOL0056-0120)
 
-
 For more info on [general safety trainings](https://ehs.ucmerced.edu/general-programs/safety-training/courses)
+
+## Special Cases
+If you are interested in conducting experiments where you anticipate needed to use biological material (e.g., microbial cell lines, crisper/cas, heterologous expression), we will need to request a [Biological Use Authorization](https://ehs.ucmerced.edu/researchers-labs/biological-safety/biological-use-authorization-bua). Please talk to Maggie about submitting this as needed. 
