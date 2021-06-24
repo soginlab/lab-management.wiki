@@ -4,7 +4,7 @@ We log all of our safety trainings in a [google spread sheet](https://docs.googl
 
 You may find many of these courses online in the [UC learning center](https://uc.sumtotal.host/Core/dash/home)
 
-## Prior to entering the lab
+## Prior to Entering the Lab
 All lab members must take the following courses prior to starting in the lab and at least once every three years: 
 * Laboratory Safety Fundamentals (ME-EHS-UCLOL0045)
 * Fire safety in the lab (ME-EHS-FIRESAFE-02-1019)
@@ -12,7 +12,7 @@ All lab members must take the following courses prior to starting in the lab and
 * Biosafety (ME-EHS-BIOSAF-COMPLIANCE)
 
 **PPE**
-In addition to these safety courses, you also must take a PPE quiz after understanding the Lab Hazard Assessment in the Health and Safety Module. See[here](https://ehs.ucmerced.edu/researchers-labs/ppe/obtaining-ppe) for more details. After following these instructions and completing the PPE safety training, you will need to obtain PPE through the campus EH&S department 
+In addition to these safety courses, you also must take a PPE quiz after understanding the Lab Hazard Assessment in the Health and Safety Module. See [here](https://ehs.ucmerced.edu/researchers-labs/ppe/obtaining-ppe) for more details. After following these instructions and completing the PPE safety training, you will need to obtain PPE through the campus EH&S department 
 
 
 ## Long Term Members
