@@ -1,5 +1,8 @@
 Safe science is good science - we care deeply that you remain safe while working in the laboratory. Our lab is considered a BLS2 lab, this means that the lab space contains hazards that may pose a moderate danger to you if you are exposed. Therefore, it is essential that prior to starting in the lab, you receive get safety training and keep these trainings up to date. Furthermore, while working in the lab, you must wear appropriate PPE, including long pants and closed toed shoes. Members of the lab who do not wear PPE while working in the lab will be asked to go home until you are prepared for lab work. 
 
+UC Merced has a general [lab safety plan](https://github.com/soginlab/lab-management/blob/main/assets/ucmlabsafetyplan_update_1-23-2014_-final_version%20(1).pdf). We also have a lab safety plan specific to our use of the laboratory see here. 
+
+
 We log all of our safety trainings in a [google spread sheet](https://docs.google.com/spreadsheets/d/1SIM-9xWHinFkTN9R9fQJwvnUt8JSBglAzh_QCSfwSbE/edit#gid=0) in our lab's google drive. Please also upload all training certificates to the [google drive folder](https://drive.google.com/drive/u/1/folders/1gTFrDl7dG8JK7g6vZrZC7WT--BjAUb4s) under your name.  
 
 You may find many of these courses online in the [UC learning center](https://uc.sumtotal.host/Core/dash/home)
