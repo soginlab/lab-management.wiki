@@ -4,13 +4,15 @@ We log all of our safety trainings in a [google spread sheet](https://docs.googl
 
 You may find many of these courses online in the [UC learning center](https://uc.sumtotal.host/Core/dash/home)
 
-## All lab members must take the following courses prior to starting in the lab and at least once every three years: 
+## Prior to entering the lab
+All lab members must take the following courses prior to starting in the lab and at least once every three years: 
 * Laboratory Safety Fundamentals (ME-EHS-UCLOL0045)
 * Fire safety in the lab (ME-EHS-FIRESAFE-02-1019)
 * Hazmat Spill Response and DOT awareness (ME-EHS-EC-DOTAWAR-01-00-0514)
 * Biosafety (ME-EHS-BIOSAF-COMPLIANCE)
 
-## Graduate and other long term members (>1 year) must take the following: 
+## Long Term Members
+Graduate and other long term members (>1 year) must take the following: 
 * Field Safety (ME-EHS-IL-FIELDSA-01-00-0810) - https://ehs.ucmerced.edu/researchers-labs/field-safety
 * Compressed Gases (ME-EHS-UCSKSS0019-ECO)
 * IATA Biological Dangerous Good Shipping (ME-EHS-IL-BIOSHIP-01)
