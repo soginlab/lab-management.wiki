@@ -1,4 +1,4 @@
-# Welcome to the SoginLab management website
+# Welcome to the Sogin Lab management website
 
 Here you can find information on the practices we use here in the Sogin lab. 
 
