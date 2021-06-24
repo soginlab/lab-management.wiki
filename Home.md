@@ -1,5 +1,8 @@
 # Welcome to the SoginLab management website
 
-Here you can find information on the practices we use here in the sogin lab. Please use the sidebar for navigation
+Here you can find information on the practices we use here in the Sogin lab. 
 
-For mentorship philosophy and expectations see [here](https://github.com/soginlab/lab-management/wiki/Mentorship) 
+This wiki contains information on our lab [mentorship](https://github.com/soginlab/lab-management/wiki/Mentorship) practices, [lab safety](https://github.com/soginlab/lab-management/wiki/Lab-Safety),and [grant](https://github.com/soginlab/lab-management/wiki/Grant-Writing-Resources) 
+
+It will continue to be populated so check back for updates
+
