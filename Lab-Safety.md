@@ -11,6 +11,10 @@ All lab members must take the following courses prior to starting in the lab and
 * Hazmat Spill Response and DOT awareness (ME-EHS-EC-DOTAWAR-01-00-0514)
 * Biosafety (ME-EHS-BIOSAF-COMPLIANCE)
 
+**PPE**
+In addition to these safety courses, you also must take a PPE quiz after understanding the Lab Hazard Assessment in the Health and Safety Module. See[here](https://ehs.ucmerced.edu/researchers-labs/ppe/obtaining-ppe) for more details. After following these instructions and completing the PPE safety training, you will need to obtain PPE through the campus EH&S department 
+
+
 ## Long Term Members
 Graduate and other long term members (>1 year) must take the following: 
 * Field Safety (ME-EHS-IL-FIELDSA-01-00-0810) - https://ehs.ucmerced.edu/researchers-labs/field-safety
@@ -19,10 +23,5 @@ Graduate and other long term members (>1 year) must take the following:
 * Injury & Illness Prevention Program (IIPP)
 * Waste Management (ME-EHS-WASTEM-UCLOL0056-0120)
 
-## PPE (required)
-In addition to these safety courses, you also must take a PPE quiz after understanding the Lab Hazard Assessment. 
-See here: https://ehs.ucmerced.edu/researchers-labs/ppe/obtaining-ppe
-After following these instructions and completing the PPE safety training, you will need to obtain PPE through the campus EH&S department 
 
-
-For more info on general safety trainings:  https://ehs.ucmerced.edu/general-programs/safety-training/courses
+For more info on [general safety trainings](https://ehs.ucmerced.edu/general-programs/safety-training/courses)
