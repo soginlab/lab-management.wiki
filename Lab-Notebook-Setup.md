@@ -1,9 +1,3 @@
----
-layout: post
-title: "Forking the Sogin Open Lab Notebook for Your GitHub"
-author: Maggie Schedl
----
-
 
 ### Forking and Modifying to set up your Notebook Site  
 #### All steps that can be done through the terminal instead of a GUI will be written for doing in the terminal because it is good practice to use the shell  
