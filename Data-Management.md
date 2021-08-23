@@ -1,29 +1,28 @@
 # Lab Data Practices
 
-In the Sogin lab we have a formatted way of keeping track our specimens and samples. This is an important best practice, as it allows for open communication and ease of understanding for everyone in the lab. It also makes project collaboration easier and more efficient. 
-The practices we have developed are outlined below.
+In the Sogin lab we have a systematic method for keeping track of our daily lab activities, including data and metadata surrounding our valuable samples, specimens, and experiments. These best practices allow for open communication between our lab members and those of general scientific community. As a member of the lab, we require you to follow the practices outlined below when collecting new samples and setting up new experiments. 
 
 ## Shared Access
-The Lab google drive has a specific folder where all sampling information needs to be input after it has been collected: [05_lab_samples](https://drive.google.com/drive/u/1/folders/1YV2QmPwu59RFdhuRHDg61L6td-dUGdeK)
+The Lab google drive has a specific folder where all sampling and project information needs to be collected: [05_lab_samples](https://drive.google.com/drive/u/1/folders/1YV2QmPwu59RFdhuRHDg61L6td-dUGdeK)
 
-There are four different file types within the lab sample folder. Not all files will need to have data added to them for each project.
+There are four different file types within the lab sample folder. Not all files or fields are required to be be filled out for each project. 
 
-## Project Data
+## Project Nr
 ### Relevant file: [01_project-nrs-metabar](https://docs.google.com/spreadsheets/d/1MvmgwkO-5S_VWq8ReR_huMF01aiFXwEdtrkB0EhMDZE/edit#gid=0)
-The first file type is where metadata for the entire project will go. it should include a specific code,  the Project-Number, which will be used to refer to the project throughout the rest of the documentation. It should also include any relavent dates, a short project description, the name of the project lead, and any associated sample numbers.
+This is the principle file where we document and organize specific laboratory projects. It must contain a unique project code that can be linked to other organizational documents. You must also include relevant sampling / experimental dates, a short project description, the name of the project lead, and any associated sample numbers. As the project progresses, please fill in remaining fields to track the progress of the project. 
 
 ## Sample and Specimen Data
 ### Relevant files: [02_specimen-nr-metabar](https://docs.google.com/spreadsheets/d/1hj3eONOLAlRPCDsVnzyo2xRCqGyRFeYmqFSCZrlFaoY/edit#gid=0), [02_SAM-nr-metabar](https://docs.google.com/spreadsheets/d/1T7cOfDD9znqeAOQgAefI-CtHOFiJDuTXOW3iXnkGoZo/edit#gid=0)
 
-The second file type is the one used for both sample and specimen data. Depending on the project, you may only need to use one of these. For our purposes a specimen refers to an individual with known properties, such as a genotype or history. A sample refers to single replicate piece of data collected on a specific date. a single specimen may produce multiple samples depending on the project. For example, if you were to do an experiment comparing the exudate of the rhizome at different times of day, the plant that the exudate was being collected from would be the Specimen, but each time the exudate was collected would qualify as an individual sample. 
+For all samples and/or specimens collected in the lab, you must fill out these two spreadsheets. Depending on the project, you many only need one of them. Samples are individual organisms, sediments, waters collected at a specific date, time and location. Specimens refer to individuals  that can lead to multiple samples. For example, if you were to do an experiment comparing the root exudates at different times of day, the plant that the exudate was being collected from would be the Specimen, but each time the exudate was collected would qualify as an individual sample. 
 
-When entering data, please be sure to fill out all the neccessary columns, which are highlighted in green in both files. If you have any questions about any of the categories feel free to ask. Below are some more detailed descriptions on a few of the columns which may need further explanation from the sample numbers file.
+When entering data, please be sure to fill out all the necessary columns, which are highlighted in green in both files. If you have any questions about any of the categories feel free to ask. Below are some more detailed descriptions on a few of the columns which may need further explanation from the sample numbers file.
 
-Sample storage - The sample storage column refers to the physical parameters and location at which samples are being stored for example, -80C Freezer or a 4C Fridge. You may also want to specify the location more specifically, especially if they are in a shared box, by including, shelf and box position locations.
+Sample storage - The sample storage column refers to the physical parameters and location at which samples are being stored for example, -80C Freezer or a 4C Fridge. You must also specify the specific location location of the sample, i.e., -80C freeze, Rack A1.
 
-Sample Protocol - This should include a brief but detailed description of the methodology used in collecting the sample, and should include parameters such as sample volumes, preservative volumes and temporary storage practices.
+Sample Protocol - This should include a brief but detailed description of the methodology used in collecting the sample, and should include parameters such as sample volumes, preservative volumes, and temporary storage practices.
 
-MIMMARKS package - the MIMARKS package refers to the package which will be used to submit genomic data to NCBI's database Biosample. for the purposes of our lab, your sample types will likely fall into one of two categories, MIMARKS specimen-Host associated or MIMARKS specimen-Sediment. This will determine which of the corresponding MIMARKS data files needs to be filled out for that sample. For more info on MIMARKS see below.
+MIMMARKS package - the MIMARKS package refers to the package which will be used to submit genomic data to NCBI's Biosample database. For the purposes of our lab, your sample types will likely fall into one of two categories, MIMARKS specimen-Host associated or MIMARKS specimen-Sediment. This will determine which of the corresponding MIMARKS data files needs to be filled out for that sample. For more info on MIMARKS see below.
 
 ## MIMARKS Package data
 ### Relavent files: [03_MIMARKS.specimen.sediment.5.0](https://docs.google.com/spreadsheets/d/1oVX2d_U0kYruVRkwJSp89lvMSB9EeDEW/edit#gid=935309231), [03_MIMARKS.specimen.host-associated.5.0](https://docs.google.com/spreadsheets/d/1Lpc6ObPiRqo1dqmcLUrDL7oyoTC98vyg/edit#gid=1473722475)
@@ -39,5 +38,6 @@ In addition to ENVO codes, a standardized name must be input for the sample's co
 
 ## Experimental data
 ### Relevant files: [04_exp-nr-metabar](https://docs.google.com/spreadsheets/d/1OmkQecucP916PkfCRrraU3v8uAyo0A6oNblnT1iNNxA/edit#gid=0)
- The last section that needs to be filled out is the Experimental data section. This section records important information on experiments which may be subsets of larger projects. All columns in this should be filled out as the data is obtained. the protocol for the experiment should be descirbed in brief or linked to directly in the protocols folder if it is a standardized protocol. All data files produced as part of an experiment should retain the experiment number somewhere in the file name.
+
+Finally, once you use a sample in a wet lab experiment (e.g., DNA extraction), you must fill out this form. All fields need an entry anad should be filled out as soon as the data is collected. The protocol for the experiment should be described in brief or linked to directly in the protocols folder if it is a standardized protocol. All data files produced as part of an experiment should retain the experiment number somewhere in the file name.
 
