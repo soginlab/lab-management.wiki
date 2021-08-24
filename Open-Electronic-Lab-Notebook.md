@@ -6,13 +6,13 @@ We wish to practice open science and community our methods and results as rapidl
 
 ## Resources for github
 1. [macdown](https://macdown.uranusjr.com/)
-> If you use a mac, I like this software for writing and visualizing markdown files
+If you use a mac, I like this software for writing and visualizing markdown files
 
-2.[github desktop](https://desktop.github.com/)
-> helps to keep track of status of github repos
+2. [github desktop](https://desktop.github.com/)
+helps to keep track of status of github repos
 
 3. learn more about [git](https://lab.github.com/)
-> a general source for online git hub tutorials
+a general source for online git hub tutorials
 
 
 ## Forking and Modifying to set up your Notebook Site  
