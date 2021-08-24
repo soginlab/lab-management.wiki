@@ -1,11 +1,21 @@
-### Sogin Lab Notebooks
+##Sogin Lab Notebooks
 
 We wish to practice open science and community our methods and results as rapidly and reproducibly as possible. Check here for a directory of lab notebooks:
 
 [Maggie's Notebook](https://esogin.github.io/Maggie-Sogin-Lab-Notebook/) 
 
+##Resources for github
+1. [macdown](https://macdown.uranusjr.com/)
+> If you use a mac, I like this software for writing and visualizing markdown files
 
-### Forking and Modifying to set up your Notebook Site  
+2.[github desktop](https://desktop.github.com/)
+> helps to keep track of status of github repos
+
+3. learn more about [git](https://lab.github.com/)
+> a general source for online git hub tutorials
+
+
+##Forking and Modifying to set up your Notebook Site  
 #### All steps that can be done through the terminal instead of a GUI will be written for doing in the terminal because it is good practice to use the shell  
 _Written by Maggie Schedl of the [Putnam Lab](https://github.com/Putnam-Lab/Lab_Management) with edits for the Sogin lab by Sophia MacVittie_
 
