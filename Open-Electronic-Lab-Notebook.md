@@ -3,6 +3,7 @@
 We wish to practice open science and community our methods and results as rapidly and reproducibly as possible. Check here for a directory of lab notebooks:
 
 [Maggie's Notebook](https://esogin.github.io/Maggie-Sogin-Lab-Notebook/) 
+[Sophie's Notebook](https://smacvittie.github.io/Sophia-MacVittie-Sogin-Lab-Notebook/)
 
 ## Resources for github
 1. [macdown](https://macdown.uranusjr.com/)
@@ -50,7 +51,7 @@ _Written by Maggie Schedl of the [Putnam Lab](https://github.com/Putnam-Lab/Lab_
 
 11. Back in GitHub online, go to the setting tab again. Scroll to the GitHub Pages section; this is where you tell the site that you want your notebook to be made into a website. Use the dropdown menu to change the source to master branch.
 
-12. A box will come up that says your site is ready to be published/is published and then gives you a link that will look something like this: https://smacvittie.github.io/Sophia-Macvittie-Sogin-Lab-Notebook/ but with your username and repo name. You may have to go back and click on settings again for it to go. Copy this url.
+12. A box will come up that says your site is ready to be published/is published and then gives you a link that will look something like this: https://smacvittie.github.io/Sophia-MacVittie-Sogin-Lab-Notebook/ but with your username and repo name. You may have to go back and click on settings again for it to go. Copy this url.
 
 13. Go back to the <>Code section.  At the top it says "Open Lab Notebook" and the link to Maggies's Notebook. Click edit, rename the description to whatever you want, and paste the link you got from the settings page. This makes it so that people can click the link directly when they get to your repository and it will take them to your site instead of Maggie's.
 
@@ -74,7 +75,7 @@ _Written by Maggie Schedl of the [Putnam Lab](https://github.com/Putnam-Lab/Lab_
 
 > _You may have to put in your login information if this is your first push. You can also set this up so you won't have to login again: `git config --global user.name "John Doe"` and `git config --global user.email johndoe@example.com`_
 
-20. There are a few more things to change. On your computer open the _layouts folder and open the default.html file. Edit line 45 to be the link to your GitHub notebook (ex. https://smacvittie.github.io/Sophia-Macvittie-Sogin-Lab-Notebook/)
+20. There are a few more things to change. On your computer open the _layouts folder and open the default.html file. Edit line 45 to be the link to your GitHub notebook (ex. https://smacvittie.github.io/Sophia-MacVittie-Sogin-Lab-Notebook/)
 
 21. Save the file and push it to GitHub
 
