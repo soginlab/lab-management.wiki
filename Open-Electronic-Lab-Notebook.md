@@ -3,6 +3,7 @@
 We wish to practice open science and community our methods and results as rapidly and reproducibly as possible. Check here for a directory of lab notebooks:
 
 [Maggie's Notebook](https://esogin.github.io/Maggie-Sogin-Lab-Notebook/) 
+
 [Sophie's Notebook](https://smacvittie.github.io/Sophia-MacVittie-Sogin-Lab-Notebook/)
 
 ## Resources for github
