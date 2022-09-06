@@ -7,6 +7,8 @@ We log all of our safety trainings in a [google spread sheet](https://docs.googl
 
 You may find many of these courses online in the [UC learning center](https://uc.sumtotal.host/Core/dash/home)
 
+In order to take these courses, you may need to request a UC learning account, see [here](https://ehs.ucmerced.edu/form/register-trainings?_gl=1%2A6lan8h%2A_ga%2AMTg1OTYxMzQ4My4xNjYwNjg0NDg0%2A_ga_TSE2LSBDQZ%2AMTY2MjE0NTQ1OS4xNy4xLjE2NjIxNDYyNDIuNjAuMC4w) for more info. 
+
 ## Prior to Entering the Lab
 All lab members must take the following courses prior to starting in the lab and at least once every three years: 
 * Laboratory Safety Fundamentals (ME-EHS-UCLOL0045)
