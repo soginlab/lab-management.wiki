@@ -23,6 +23,8 @@ If you also plan to work with bacteria cultures you will need to complete the fo
 **PPE**
 In addition to these safety courses, you also must take a PPE quiz after understanding the Lab Hazard Assessment in the Risk and Safety Solutions. See [here](https://ehs.ucmerced.edu/researchers-labs/ppe/obtaining-ppe) for more details. After following these instructions and completing the PPE safety training, you will need to obtain PPE through the campus EH&S department 
 
+**Lab Safety Plan Training Sheet**
+After completing all the required online trainings you'll need to sign a lab safety plan training sheet. This should be done in the lab and a hard copy needs to be stored in the lab safety binder. A blank copy of the form can be found on the labs google drive [here](https://docs.google.com/document/d/1BVzZRPwBrSqMxI1JqJDLwsQh3vrCm1bqc5gQTzPLSIo/edit).
 
 ## Long Term Members
 Graduate and other long term members (>1 year) must take the following: 
