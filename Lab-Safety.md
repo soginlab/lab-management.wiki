@@ -7,7 +7,7 @@ We log all of our safety trainings in a [google spread sheet](https://docs.googl
 
 You may find many of these courses online in the [UC learning center](https://uc.sumtotal.host/Core/dash/home)
 
-In order to take these courses, you may need to request a UC learning account, see [here](https://ehs.ucmerced.edu/form/register-trainings?_gl=1%2A6lan8h%2A_ga%2AMTg1OTYxMzQ4My4xNjYwNjg0NDg0%2A_ga_TSE2LSBDQZ%2AMTY2MjE0NTQ1OS4xNy4xLjE2NjIxNDYyNDIuNjAuMC4w) for more info. 
+In order to take these courses, you will need to request a UC learning account, see [here](https://ehs.ucmerced.edu/form/register-trainings?_gl=1%2A6lan8h%2A_ga%2AMTg1OTYxMzQ4My4xNjYwNjg0NDg0%2A_ga_TSE2LSBDQZ%2AMTY2MjE0NTQ1OS4xNy4xLjE2NjIxNDYyNDIuNjAuMC4w) for more info. 
 
 ## Prior to Entering the Lab
 All lab members must take the following courses prior to starting in the lab and at least once every three years: 
@@ -19,6 +19,8 @@ All lab members must take the following courses prior to starting in the lab and
 
 If you also plan to work with bacteria cultures you will need to complete the following: 
 * Medical Waste Management 
+
+Please also make sure to certify the LHAT on Risk and Safety. 
 
 **PPE**
 In addition to these safety courses, you also must take a PPE quiz after understanding the Lab Hazard Assessment in the Risk and Safety Solutions. See [here](https://ehs.ucmerced.edu/researchers-labs/ppe/obtaining-ppe) for more details. After following these instructions and completing the PPE safety training, you will need to obtain PPE through the campus EH&S department 
