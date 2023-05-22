@@ -42,6 +42,6 @@ In addition to ENVO codes, a standardized name must be input for the sample's co
 Finally, once you use a sample in a wet lab experiment (e.g., DNA extraction), you must fill out this form. All fields need an entry anad should be filled out as soon as the data is collected. The protocol for the experiment should be described in brief or linked to directly in the protocols folder if it is a standardized protocol. All data files produced as part of an experiment should retain the experiment number somewhere in the file name.
 
 ## Sogin Lab Box folder
-Relevant files: [Box Data Repository](https://ucmerced.app.box.com/folder/199305180190)
+###Relevant files: [Box Data Repository](https://ucmerced.app.box.com/folder/199305180190)
 
 Throughout experiments, in addition to keeping track of any samples or specimen on the google drive, all data should be backed up on the Box drive in the data repository. Within the repository, each project should get it's own folder that contains a ReadMe file, as well as folder for both unprocessed data (raw sequences, photos etc.) and a processed data file ( MAGs,assemblies, etc.) See the repository structure [here](https://ucmerced.app.box.com/file/1172078338587).
